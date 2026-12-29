@@ -810,7 +810,7 @@ namespace LayeredSelectionDisplay.Systems
 
                 if (m_PrimaryEntityBinding.value.Index == index && m_PrimaryEntityBinding.value.Version == version)
                 {
-                    m_PrimaryEntityBinding.Update(m_SelectedEntitiesBinding.value.Entities[0]);
+                    m_PrimaryEntityBinding.Update(currentList.Entities.Count > 0 ? currentList.Entities[0] : new SelectedEntity());
                     m_PrimaryEntityBinding.TriggerUpdate();
                 }
             }
@@ -860,7 +860,7 @@ namespace LayeredSelectionDisplay.Systems
 
                 if (m_PrimaryEntityBinding.value.Index == index && m_PrimaryEntityBinding.value.Version == version)
                 {
-                    m_PrimaryEntityBinding.Update(m_SelectedEntitiesBinding.value.Entities[0]);
+                    m_PrimaryEntityBinding.Update(selectedEntities.Entities.Count > 0 ? selectedEntities.Entities[0] : new SelectedEntity());
                     m_PrimaryEntityBinding.TriggerUpdate();
                 }
             }
